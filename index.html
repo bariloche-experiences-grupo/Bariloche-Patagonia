@@ -236,11 +236,15 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   <div class="depto-group visible" id="dep-d1">
     <div class="video-block visible" id="vd1-es">
       <div class="video-label"><strong>Vista al Nahuel Huapi · Patio propio y cochera · Depto 1</strong><span id="vd1-es-label">Estacionamiento, ubicación y llaves</span></div>
-      <div class="video-wrap"><iframe src="https://www.youtube.com/embed/WeS2YTzyC5o" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe></div>
+      <div class="video-wrap"><iframe src="https://www.youtube.com/embed/R0kVuvYvprM" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe></div>
     </div>
     <div class="video-block" id="vd1-en">
       <div class="video-label"><strong>Vista al Nahuel Huapi · Patio propio y cochera · Apt 1</strong>Parking, location &amp; keys</div>
-      <div class="video-wrap"><iframe src="https://www.youtube.com/embed/Y1rbaEYxRJQ" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe></div>
+      <div class="video-wrap"><iframe src="https://www.youtube.com/embed/FFTtX5AhOfI" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe></div>
+    </div>
+    <div class="video-block" id="vd1-pt">
+      <div class="video-label"><strong>Vista al Nahuel Huapi · Patio propio y cochera · Apto 1</strong>Estacionamento, localização e chaves</div>
+      <div class="video-wrap"><iframe src="https://www.youtube.com/embed/wL-4_VDr0Uc" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe></div>
     </div>
     <div class="steps">
       <div class="step-item"><div class="step-num">1</div>
@@ -1260,7 +1264,7 @@ function syncVideos(){
   const videoLang = currentLang === 'en' ? 'en' : 'es';
   ['d1','d2'].forEach(dep => {
     document.querySelectorAll('#dep-'+dep+' .video-block').forEach(v => v.classList.remove('visible'));
-    const target = document.getElementById('v'+dep+'-'+videoLang);
+    const target = document.getElementById('v'+dep+'-'+currentLang) || document.getElementById('v'+dep+'-'+videoLang);
     if(target) target.classList.add('visible');
   });
 }
